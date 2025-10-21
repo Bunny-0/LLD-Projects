@@ -1,0 +1,16 @@
+package com.example.LLD.Entity;
+
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "users")
+public class User {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    int id;
+
+    String name;
+    String email;
+    String phoneNumber;
+}
